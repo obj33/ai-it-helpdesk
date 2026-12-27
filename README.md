@@ -59,3 +59,8 @@ This is a self-contained portfolio prototype, not an enterprise ticketing system
 
 ## Interview discussion
 Explain tokenization, inverse document frequency, cosine similarity, threshold tradeoffs, local persistence, CSV injection defenses and the difference between retrieval and generative AI.
+
+
+## Local Python companion API
+
+The [Portfolio Retrieval API](https://github.com/obj33/ai-portfolio-api) adds a separately runnable BM25 retrieval service, SQLite ticket metadata, bearer-token authentication, bounded JSON input, and a structured evidence contract for a future model adapter. Run the API's Python unit/integration tests and use its /retrieve endpoint with domain `relay` or see its README for setup. The original public demo remains entirely browser-local; it is not connected to the API or a generative LLM. The API is a local educational prototype, not production hosting.
